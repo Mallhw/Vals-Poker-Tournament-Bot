@@ -3,7 +3,7 @@
 Train Qwen3.6-35B-A3B to play 6-player poker, then enter it in the arena.
 
 Team **pineapple**'s code from the Applied Compute × Vals Pokerbots hackathon (Nov 2026). Peak **#2** on the
-ranked ladder (rating 1191); finished **8th of 11 teams**. Start with **[SUMMARY.md](SUMMARY.md)** for results
+ranked ladder (rating 1191); Won **2.5k**. Start with **[SUMMARY.md](SUMMARY.md)** for results
 and lessons, [`reports/`](reports/) for model comparisons, and [`lab/LAB.md`](lab/LAB.md) for the full
 experiment notebook. Built on [Applied-Compute/pokerbots-starter](https://github.com/Applied-Compute/pokerbots-starter).
 Trained weights are not included (they lived on AC2).
